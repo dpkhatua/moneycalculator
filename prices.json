@@ -64,11 +64,11 @@
     "currency": "USD"
   },
   "BTC-USD": {
-    "price": 59744.2812,
+    "price": 59374.0586,
     "currency": "USD"
   },
   "ETH-USD": {
-    "price": 1656.61,
+    "price": 1650.23,
     "currency": "USD"
   },
   "ADANIENT.NS": {
@@ -475,6 +475,10 @@
     "price": 190.7,
     "currency": "INR"
   },
+  "SETFNN50.NS": {
+    "price": 777.95,
+    "currency": "INR"
+  },
   "TMPV.NS": {
     "price": 258.0,
     "currency": "INR"
@@ -495,5 +499,5 @@
     "price": 1793.2,
     "currency": "INR"
   },
-  "updatedAt": "2026-11-28T05:16:41.091209+00:00"
+  "updatedAt": "2026-11-28T14:40:24.329156+00:00"
 }
