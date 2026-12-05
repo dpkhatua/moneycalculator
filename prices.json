@@ -64,11 +64,11 @@
     "currency": "USD"
   },
   "BTC-USD": {
-    "price": 44934.1289,
+    "price": 44192.9883,
     "currency": "USD"
   },
   "ETH-USD": {
-    "price": 1405.79,
+    "price": 1349.5699,
     "currency": "USD"
   },
   "ADANIENT.NS": {
@@ -225,6 +225,10 @@
   },
   "ICICIGI.NS": {
     "price": 1686.0,
+    "currency": "INR"
+  },
+  "ICICIPRULI.NS": {
+    "price": 473.0,
     "currency": "INR"
   },
   "INDIGO.NS": {
@@ -424,7 +428,7 @@
     "currency": "INR"
   },
   "HDFCSML250.NS": {
-    "price": 181.93,
+    "price": 181.68,
     "currency": "INR"
   },
   "IREDA.NS": {
@@ -452,15 +456,15 @@
     "currency": "INR"
   },
   "MID150CASE.NS": {
-    "price": 11.47,
+    "price": 11.45,
     "currency": "INR"
   },
   "MAFANG.NS": {
-    "price": 244.5,
+    "price": 245.33,
     "currency": "INR"
   },
   "NIFTYBEES.NS": {
-    "price": 293.1,
+    "price": 293.94,
     "currency": "INR"
   },
   "POLYCAB.NS": {
@@ -469,6 +473,10 @@
   },
   "RVNL.NS": {
     "price": 185.9,
+    "currency": "INR"
+  },
+  "SETFNN50.NS": {
+    "price": 787.6,
     "currency": "INR"
   },
   "TMPV.NS": {
@@ -480,7 +488,7 @@
     "currency": "INR"
   },
   "TRIDENT.NS": {
-    "price": 24.04,
+    "price": 24.02,
     "currency": "INR"
   },
   "YESBANK.NS": {
@@ -491,5 +499,5 @@
     "price": 1934.4,
     "currency": "INR"
   },
-  "updatedAt": "2026-12-05T08:35:41.057102+00:00"
+  "updatedAt": "2026-12-05T17:35:24.967276+00:00"
 }
