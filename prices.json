@@ -64,11 +64,11 @@
     "currency": "USD"
   },
   "BTC-USD": {
-    "price": 47455.8594,
+    "price": 47663.1094,
     "currency": "USD"
   },
   "ETH-USD": {
-    "price": 1456.49,
+    "price": 1457.75,
     "currency": "USD"
   },
   "ADANIENT.NS": {
@@ -225,6 +225,10 @@
   },
   "ICICIGI.NS": {
     "price": 1680.0,
+    "currency": "INR"
+  },
+  "ICICIPRULI.NS": {
+    "price": 458.0,
     "currency": "INR"
   },
   "INDIGO.NS": {
@@ -471,6 +475,10 @@
     "price": 187.25,
     "currency": "INR"
   },
+  "SETFNN50.NS": {
+    "price": 791.5,
+    "currency": "INR"
+  },
   "TMPV.NS": {
     "price": 266.65,
     "currency": "INR"
@@ -491,5 +499,5 @@
     "price": 1993.9,
     "currency": "INR"
   },
-  "updatedAt": "2026-12-12T03:50:37.728368+00:00"
+  "updatedAt": "2026-12-12T19:03:25.841546+00:00"
 }
