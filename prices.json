@@ -1,74 +1,74 @@
 {
   "AAPL": {
-    "price": 329.085,
+    "price": 328.2,
     "currency": "USD"
   },
   "MSFT": {
-    "price": 441.0696,
+    "price": 438.8,
     "currency": "USD"
   },
   "NVDA": {
-    "price": 136.27,
+    "price": 137.985,
     "currency": "USD"
   },
   "AVGO": {
-    "price": 380.195,
+    "price": 388.585,
     "currency": "USD"
   },
   "NASA": {
-    "price": 20.125,
+    "price": 20.375,
     "currency": "USD"
   },
   "IXHL": {
-    "price": 2.76,
+    "price": 2.63,
     "currency": "USD"
   },
   "SMH": {
-    "price": 461.7901,
+    "price": 468.505,
     "currency": "USD"
   },
   "SPCX": {
-    "price": 150.05,
+    "price": 152.665,
     "currency": "USD"
   },
   "UBER": {
-    "price": 59.36,
+    "price": 58.82,
     "currency": "USD"
   },
   "RKLB": {
-    "price": 56.0886,
+    "price": 56.79,
     "currency": "USD"
   },
   "LUNR": {
-    "price": 9.175,
+    "price": 9.365,
     "currency": "USD"
   },
   "PL": {
-    "price": 11.9089,
+    "price": 12.3,
     "currency": "USD"
   },
   "RDW": {
-    "price": 5.985,
+    "price": 6.08,
     "currency": "USD"
   },
   "BKSY": {
-    "price": 15.75,
+    "price": 16.1,
     "currency": "USD"
   },
   "ASTS": {
-    "price": 25.64,
+    "price": 25.87,
     "currency": "USD"
   },
   "SPIR": {
-    "price": 7.185,
+    "price": 7.145,
     "currency": "USD"
   },
   "BTC-USD": {
-    "price": 45677.0703,
+    "price": 46047.6602,
     "currency": "USD"
   },
   "ETH-USD": {
-    "price": 1477.6899,
+    "price": 1487.55,
     "currency": "USD"
   },
   "ADANIENT.NS": {
@@ -491,5 +491,5 @@
     "price": 1857.7,
     "currency": "INR"
   },
-  "updatedAt": "2026-12-17T17:00:16.699268+00:00"
+  "updatedAt": "2026-12-17T20:58:16.451321+00:00"
 }
