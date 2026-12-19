@@ -64,11 +64,11 @@
     "currency": "USD"
   },
   "BTC-USD": {
-    "price": 47077.3516,
+    "price": 47131.8516,
     "currency": "USD"
   },
   "ETH-USD": {
-    "price": 1566.75,
+    "price": 1566.96,
     "currency": "USD"
   },
   "ADANIENT.NS": {
@@ -225,6 +225,10 @@
   },
   "ICICIGI.NS": {
     "price": 1650.0,
+    "currency": "INR"
+  },
+  "ICICIPRULI.NS": {
+    "price": 451.9,
     "currency": "INR"
   },
   "INDIGO.NS": {
@@ -424,7 +428,7 @@
     "currency": "INR"
   },
   "HDFCSML250.NS": {
-    "price": 182.52,
+    "price": 181.8,
     "currency": "INR"
   },
   "IREDA.NS": {
@@ -452,15 +456,15 @@
     "currency": "INR"
   },
   "MID150CASE.NS": {
-    "price": 11.5,
+    "price": 11.48,
     "currency": "INR"
   },
   "MAFANG.NS": {
-    "price": 240.96,
+    "price": 241.46,
     "currency": "INR"
   },
   "NIFTYBEES.NS": {
-    "price": 294.23,
+    "price": 294.4,
     "currency": "INR"
   },
   "POLYCAB.NS": {
@@ -491,5 +495,5 @@
     "price": 1860.1,
     "currency": "INR"
   },
-  "updatedAt": "2026-12-19T05:51:45.935199+00:00"
+  "updatedAt": "2026-12-19T11:09:56.029981+00:00"
 }
