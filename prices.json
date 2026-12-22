@@ -64,432 +64,432 @@
     "currency": "USD"
   },
   "BTC-USD": {
-    "price": 45004.6719,
+    "price": 45586.8203,
     "currency": "USD"
   },
   "ETH-USD": {
-    "price": 1481.62,
+    "price": 1492.55,
     "currency": "USD"
   },
   "ADANIENT.NS": {
-    "price": 2265.8,
+    "price": 2271.8999,
     "currency": "INR"
   },
   "ADANIGREEN.NS": {
-    "price": 1094.7,
+    "price": 1074.0,
     "currency": "INR"
   },
   "ADANIPORTS.NS": {
-    "price": 1816.2,
+    "price": 1798.8,
     "currency": "INR"
   },
   "ADANIPOWER.NS": {
-    "price": 186.83,
+    "price": 186.05,
     "currency": "INR"
   },
   "AMBUJACEM.NS": {
-    "price": 324.25,
+    "price": 321.1,
     "currency": "INR"
   },
   "APOLLOHOSP.NS": {
-    "price": 9596.0,
+    "price": 9585.0,
     "currency": "INR"
   },
   "ASIANPAINT.NS": {
-    "price": 2550.0,
+    "price": 2525.0,
     "currency": "INR"
   },
   "AUROPHARMA.NS": {
-    "price": 1939.2,
+    "price": 1948.8,
     "currency": "INR"
   },
   "AXISBANK.NS": {
-    "price": 1392.5,
+    "price": 1392.6,
     "currency": "INR"
   },
   "BAJAJ-AUTO.NS": {
-    "price": 10380.0,
+    "price": 10247.0,
     "currency": "INR"
   },
   "BAJFINANCE.NS": {
-    "price": 1085.0,
+    "price": 1078.1,
     "currency": "INR"
   },
   "BAJAJFINSV.NS": {
-    "price": 1835.0,
+    "price": 1824.9,
     "currency": "INR"
   },
   "BANKBARODA.NS": {
-    "price": 288.95,
+    "price": 285.75,
     "currency": "INR"
   },
   "BEL.NS": {
-    "price": 426.15,
+    "price": 423.5,
     "currency": "INR"
   },
   "BHARTIARTL.NS": {
-    "price": 2016.9,
+    "price": 1994.3,
     "currency": "INR"
   },
   "BHEL.NS": {
-    "price": 452.4,
+    "price": 443.35,
     "currency": "INR"
   },
   "BPCL.NS": {
-    "price": 297.0,
+    "price": 293.55,
     "currency": "INR"
   },
   "BRITANNIA.NS": {
-    "price": 4837.0,
+    "price": 4763.8999,
     "currency": "INR"
   },
   "CANBK.NS": {
-    "price": 124.17,
+    "price": 122.28,
     "currency": "INR"
   },
   "CIPLA.NS": {
-    "price": 1525.6,
+    "price": 1516.5,
     "currency": "INR"
   },
   "COALINDIA.NS": {
-    "price": 386.9,
+    "price": 384.6,
     "currency": "INR"
   },
   "DABUR.NS": {
-    "price": 387.25,
+    "price": 382.8,
     "currency": "INR"
   },
   "DIVISLAB.NS": {
-    "price": 12600.0,
+    "price": 12630.0,
     "currency": "INR"
   },
   "DLF.NS": {
-    "price": 791.1,
+    "price": 774.1,
     "currency": "INR"
   },
   "DRREDDY.NS": {
-    "price": 1327.0,
+    "price": 1328.0,
     "currency": "INR"
   },
   "EICHERMOT.NS": {
-    "price": 8363.0,
+    "price": 8348.0,
     "currency": "INR"
   },
   "GAIL.NS": {
-    "price": 186.5,
+    "price": 180.23,
     "currency": "INR"
   },
   "GODREJCP.NS": {
-    "price": 876.0,
+    "price": 875.15,
     "currency": "INR"
   },
   "GRASIM.NS": {
-    "price": 3109.8,
+    "price": 3080.1001,
     "currency": "INR"
   },
   "HAL.NS": {
-    "price": 5762.5,
+    "price": 5720.0,
     "currency": "INR"
   },
   "HAVELLS.NS": {
-    "price": 1052.0,
+    "price": 1038.7,
     "currency": "INR"
   },
   "HCLTECH.NS": {
-    "price": 1451.7,
+    "price": 1439.8,
     "currency": "INR"
   },
   "HDFCBANK.NS": {
-    "price": 868.45,
+    "price": 864.85,
     "currency": "INR"
   },
   "HDFCLIFE.NS": {
-    "price": 590.3,
+    "price": 585.1,
     "currency": "INR"
   },
   "HEROMOTOCO.NS": {
-    "price": 5314.0,
+    "price": 5252.0,
     "currency": "INR"
   },
   "HINDALCO.NS": {
-    "price": 920.0,
+    "price": 914.55,
     "currency": "INR"
   },
   "HINDUNILVR.NS": {
-    "price": 2175.3,
+    "price": 2156.1001,
     "currency": "INR"
   },
   "ICICIBANK.NS": {
-    "price": 1624.4,
+    "price": 1621.3,
     "currency": "INR"
   },
   "ICICIGI.NS": {
-    "price": 1638.0,
+    "price": 1628.3,
     "currency": "INR"
   },
   "INDIGO.NS": {
-    "price": 5545.0,
+    "price": 5495.5,
     "currency": "INR"
   },
   "INDUSINDBK.NS": {
-    "price": 995.65,
+    "price": 980.85,
     "currency": "INR"
   },
   "INFY.NS": {
-    "price": 1115.0,
+    "price": 1110.5,
     "currency": "INR"
   },
   "IOC.NS": {
-    "price": 144.0,
+    "price": 143.66,
     "currency": "INR"
   },
   "IRCTC.NS": {
-    "price": 433.0,
+    "price": 428.7,
     "currency": "INR"
   },
   "ITC.NS": {
-    "price": 301.0,
+    "price": 300.55,
     "currency": "INR"
   },
   "JINDALSTEL.NS": {
-    "price": 1092.3,
+    "price": 1091.1,
     "currency": "INR"
   },
   "JSWENERGY.NS": {
-    "price": 485.85,
+    "price": 480.0,
     "currency": "INR"
   },
   "JSWSTEEL.NS": {
-    "price": 1300.5,
+    "price": 1299.0,
     "currency": "INR"
   },
   "JUBLFOOD.NS": {
-    "price": 430.0,
+    "price": 419.8,
     "currency": "INR"
   },
   "KOTAKBANK.NS": {
-    "price": 522.0,
+    "price": 516.9,
     "currency": "INR"
   },
   "LT.NS": {
-    "price": 4290.0,
+    "price": 4268.7998,
     "currency": "INR"
   },
   "M&M.NS": {
-    "price": 3484.6001,
+    "price": 3484.7,
     "currency": "INR"
   },
   "MARICO.NS": {
-    "price": 950.0,
+    "price": 940.1,
     "currency": "INR"
   },
   "MARUTI.NS": {
-    "price": 13639.0,
+    "price": 13569.0,
     "currency": "INR"
   },
   "MOTHERSON.NS": {
-    "price": 164.79,
+    "price": 162.7,
     "currency": "INR"
   },
   "NESTLEIND.NS": {
-    "price": 1310.0,
+    "price": 1301.3,
     "currency": "INR"
   },
   "NTPC.NS": {
-    "price": 319.05,
+    "price": 316.8,
     "currency": "INR"
   },
   "ONGC.NS": {
-    "price": 216.87,
+    "price": 215.33,
     "currency": "INR"
   },
   "PAYTM.NS": {
-    "price": 1643.0,
+    "price": 1624.0,
     "currency": "INR"
   },
   "PIDILITIND.NS": {
-    "price": 1598.6,
+    "price": 1590.2,
     "currency": "INR"
   },
   "PFC.NS": {
-    "price": 308.4,
+    "price": 302.5,
     "currency": "INR"
   },
   "PNB.NS": {
-    "price": 141.22,
+    "price": 138.9,
     "currency": "INR"
   },
   "POWERGRID.NS": {
-    "price": 266.7,
+    "price": 266.1,
     "currency": "INR"
   },
   "RECLTD.NS": {
-    "price": 279.35,
+    "price": 276.35,
     "currency": "INR"
   },
   "RELIANCE.NS": {
-    "price": 1235.5,
+    "price": 1225.2,
     "currency": "INR"
   },
   "SBILIFE.NS": {
-    "price": 1791.2,
+    "price": 1759.5,
     "currency": "INR"
   },
   "SHREECEM.NS": {
-    "price": 22445.0,
+    "price": 22235.0,
     "currency": "INR"
   },
   "SIEMENS.NS": {
-    "price": 3799.6001,
+    "price": 3730.0,
     "currency": "INR"
   },
   "SUNPHARMA.NS": {
-    "price": 2160.0,
+    "price": 2146.8,
     "currency": "INR"
   },
   "TATACONSUM.NS": {
-    "price": 1154.9,
+    "price": 1137.4,
     "currency": "INR"
   },
   "TATAPOWER.NS": {
-    "price": 324.4,
+    "price": 321.9,
     "currency": "INR"
   },
   "TATASTEEL.NS": {
-    "price": 160.91,
+    "price": 160.4,
     "currency": "INR"
   },
   "TCS.NS": {
-    "price": 2513.7,
+    "price": 2505.0,
     "currency": "INR"
   },
   "TECHM.NS": {
-    "price": 952.5,
+    "price": 943.2,
     "currency": "INR"
   },
   "TITAN.NS": {
-    "price": 4742.0,
+    "price": 4762.0,
     "currency": "INR"
   },
   "TORNTPHARM.NS": {
-    "price": 5124.5,
+    "price": 5056.0,
     "currency": "INR"
   },
   "TRENT.NS": {
-    "price": 3235.0,
+    "price": 3214.6001,
     "currency": "INR"
   },
   "TVSMOTOR.NS": {
-    "price": 4258.0,
+    "price": 4241.1001,
     "currency": "INR"
   },
   "ULTRACEMCO.NS": {
-    "price": 11790.0,
+    "price": 11730.0,
     "currency": "INR"
   },
   "UNIONBANK.NS": {
-    "price": 195.11,
+    "price": 192.05,
     "currency": "INR"
   },
   "VEDL.NS": {
-    "price": 225.25,
+    "price": 223.07,
     "currency": "INR"
   },
   "WIPRO.NS": {
-    "price": 189.6,
+    "price": 188.69,
     "currency": "INR"
   },
   "CGPOWER.NS": {
-    "price": 803.3,
+    "price": 788.8,
     "currency": "INR"
   },
   "CROMPTON.NS": {
-    "price": 226.5,
+    "price": 222.07,
     "currency": "INR"
   },
   "DEEPAKNTR.NS": {
-    "price": 1630.7,
+    "price": 1587.0,
     "currency": "INR"
   },
   "DIXON.NS": {
-    "price": 12740.0,
+    "price": 12592.0,
     "currency": "INR"
   },
   "DMART.NS": {
-    "price": 3539.8999,
+    "price": 3468.7,
     "currency": "INR"
   },
   "E2E.NS": {
-    "price": 455.85,
+    "price": 440.55,
     "currency": "INR"
   },
   "HDFCSML250.NS": {
-    "price": 181.02,
+    "price": 179.0,
     "currency": "INR"
   },
   "IREDA.NS": {
-    "price": 112.93,
+    "price": 109.76,
     "currency": "INR"
   },
   "IRFC.NS": {
-    "price": 76.38,
+    "price": 75.07,
     "currency": "INR"
   },
   "JIOFIN.NS": {
-    "price": 204.5,
+    "price": 202.53,
     "currency": "INR"
   },
   "KPITTECH.NS": {
-    "price": 561.75,
+    "price": 554.55,
     "currency": "INR"
   },
   "KWIL.NS": {
-    "price": 40.53,
+    "price": 39.44,
     "currency": "INR"
   },
   "LICI.NS": {
-    "price": 407.0,
+    "price": 405.65,
     "currency": "INR"
   },
   "MID150CASE.NS": {
-    "price": 11.37,
+    "price": 11.28,
     "currency": "INR"
   },
   "MAFANG.NS": {
-    "price": 240.67,
+    "price": 239.73,
     "currency": "INR"
   },
   "NIFTYBEES.NS": {
-    "price": 291.73,
+    "price": 290.46,
     "currency": "INR"
   },
   "POLYCAB.NS": {
-    "price": 7350.0,
+    "price": 7268.5,
     "currency": "INR"
   },
   "RVNL.NS": {
-    "price": 181.9,
+    "price": 177.73,
     "currency": "INR"
   },
   "TMPV.NS": {
-    "price": 251.15,
+    "price": 249.0,
     "currency": "INR"
   },
   "TMCV.NS": {
-    "price": 412.85,
+    "price": 405.35,
     "currency": "INR"
   },
   "TRIDENT.NS": {
-    "price": 25.27,
+    "price": 24.38,
     "currency": "INR"
   },
   "YESBANK.NS": {
-    "price": 18.47,
+    "price": 18.11,
     "currency": "INR"
   },
   "ZENTEC.NS": {
-    "price": 1916.7,
+    "price": 1898.0,
     "currency": "INR"
   },
-  "updatedAt": "2026-12-21T23:20:30.361977+00:00"
+  "updatedAt": "2026-12-22T04:39:33.068391+00:00"
 }
