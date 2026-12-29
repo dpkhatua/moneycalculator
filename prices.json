@@ -1,74 +1,74 @@
 {
   "AAPL": {
-    "price": 343.76,
+    "price": 343.26,
     "currency": "USD"
   },
   "MSFT": {
-    "price": 463.73,
+    "price": 459.835,
     "currency": "USD"
   },
   "NVDA": {
-    "price": 141.85,
+    "price": 139.855,
     "currency": "USD"
   },
   "AVGO": {
-    "price": 404.12,
+    "price": 399.94,
     "currency": "USD"
   },
   "NASA": {
-    "price": 20.25,
+    "price": 20.31,
     "currency": "USD"
   },
   "IXHL": {
-    "price": 2.5,
+    "price": 2.48,
     "currency": "USD"
   },
   "SMH": {
-    "price": 451.88,
+    "price": 444.735,
     "currency": "USD"
   },
   "SPCX": {
-    "price": 154.47,
+    "price": 156.691,
     "currency": "USD"
   },
   "UBER": {
-    "price": 60.86,
+    "price": 59.425,
     "currency": "USD"
   },
   "RKLB": {
-    "price": 54.205,
+    "price": 54.045,
     "currency": "USD"
   },
   "LUNR": {
-    "price": 9.52,
+    "price": 9.4392,
     "currency": "USD"
   },
   "PL": {
-    "price": 12.13,
+    "price": 11.985,
     "currency": "USD"
   },
   "RDW": {
-    "price": 6.15,
+    "price": 6.145,
     "currency": "USD"
   },
   "BKSY": {
-    "price": 16.98,
+    "price": 17.13,
     "currency": "USD"
   },
   "ASTS": {
-    "price": 26.5,
+    "price": 26.44,
     "currency": "USD"
   },
   "SPIR": {
-    "price": 8.16,
+    "price": 8.315,
     "currency": "USD"
   },
   "BTC-USD": {
-    "price": 48576.4492,
+    "price": 47812.0898,
     "currency": "USD"
   },
   "ETH-USD": {
-    "price": 1555.22,
+    "price": 1528.0699,
     "currency": "USD"
   },
   "ADANIENT.NS": {
@@ -244,7 +244,7 @@
     "currency": "INR"
   },
   "IRCTC.NS": {
-    "price": 427.0,
+    "price": 426.65,
     "currency": "INR"
   },
   "ITC.NS": {
@@ -408,7 +408,7 @@
     "currency": "INR"
   },
   "DEEPAKNTR.NS": {
-    "price": 1580.6,
+    "price": 1582.2,
     "currency": "INR"
   },
   "DIXON.NS": {
@@ -420,15 +420,15 @@
     "currency": "INR"
   },
   "E2E.NS": {
-    "price": 439.1,
+    "price": 438.0,
     "currency": "INR"
   },
   "HDFCSML250.NS": {
-    "price": 178.9,
+    "price": 178.94,
     "currency": "INR"
   },
   "IREDA.NS": {
-    "price": 117.34,
+    "price": 117.85,
     "currency": "INR"
   },
   "IRFC.NS": {
@@ -444,7 +444,7 @@
     "currency": "INR"
   },
   "KWIL.NS": {
-    "price": 43.25,
+    "price": 43.22,
     "currency": "INR"
   },
   "LICI.NS": {
@@ -452,15 +452,15 @@
     "currency": "INR"
   },
   "MID150CASE.NS": {
-    "price": 11.29,
+    "price": 11.24,
     "currency": "INR"
   },
   "MAFANG.NS": {
-    "price": 223.4,
+    "price": 223.43,
     "currency": "INR"
   },
   "NIFTYBEES.NS": {
-    "price": 287.59,
+    "price": 287.34,
     "currency": "INR"
   },
   "POLYCAB.NS": {
@@ -476,11 +476,11 @@
     "currency": "INR"
   },
   "TMCV.NS": {
-    "price": 391.0,
+    "price": 392.65,
     "currency": "INR"
   },
   "TRIDENT.NS": {
-    "price": 24.34,
+    "price": 24.33,
     "currency": "INR"
   },
   "YESBANK.NS": {
@@ -488,8 +488,8 @@
     "currency": "INR"
   },
   "ZENTEC.NS": {
-    "price": 1822.8,
+    "price": 1826.9,
     "currency": "INR"
   },
-  "updatedAt": "2026-12-29T10:11:11.164328+00:00"
+  "updatedAt": "2026-12-29T18:23:16.428104+00:00"
 }
