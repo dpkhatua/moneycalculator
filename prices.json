@@ -64,11 +64,11 @@
     "currency": "USD"
   },
   "BTC-USD": {
-    "price": 49419.3203,
+    "price": 49039.5898,
     "currency": "USD"
   },
   "ETH-USD": {
-    "price": 1611.03,
+    "price": 1614.29,
     "currency": "USD"
   },
   "ADANIENT.NS": {
@@ -491,5 +491,5 @@
     "price": 1827.6,
     "currency": "INR"
   },
-  "updatedAt": "2027-01-01T10:25:50.212143+00:00"
+  "updatedAt": "2027-01-01T18:38:09.964089+00:00"
 }
