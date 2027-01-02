@@ -64,11 +64,11 @@
     "currency": "USD"
   },
   "BTC-USD": {
-    "price": 46937.6211,
+    "price": 46671.2812,
     "currency": "USD"
   },
   "ETH-USD": {
-    "price": 1526.6,
+    "price": 1505.55,
     "currency": "USD"
   },
   "ADANIENT.NS": {
@@ -225,6 +225,10 @@
   },
   "ICICIGI.NS": {
     "price": 1726.7,
+    "currency": "INR"
+  },
+  "ICICIPRULI.NS": {
+    "price": 434.6,
     "currency": "INR"
   },
   "INDIGO.NS": {
@@ -491,5 +495,5 @@
     "price": 1827.6,
     "currency": "INR"
   },
-  "updatedAt": "2027-01-02T07:19:45.076226+00:00"
+  "updatedAt": "2027-01-02T14:55:30.588620+00:00"
 }
